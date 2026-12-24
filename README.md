@@ -12,6 +12,20 @@ Book 1 of the <i>AI For Everybody</i> series, by Mohammad AL-Biltaji</p>
 
 ---
 
+## النسخة العربية
+
+<div dir="rtl">
+
+<p align="center"><img src="AI-for-Everybody-Arabic-Cover.jpg" alt="غلاف الذكاء الاصطناعي للجميع" width="220"></p>
+
+<p align="center"><b>«الذكاء الاصطناعي للجميع»</b><br>كتاب من مهووس بالذكاء الاصطناعي، لكل من ليس كذلك.</p>
+
+<p align="center"><a href="AI-for-Everybody-Arabic.pdf"><b>📖 اقرأ النسخة العربية (PDF)</b></a></p>
+
+الطبعة العربية الأولى، مترجمة عن النسخة الإنجليزية، بنفس الرخصة. الرقم المعياري الدولي (ISBN) للطبعة العربية قيد الإصدار.
+
+</div>
+
 ## What is this?
 
 A free, casual book about how machines actually work, with calculators and toasters along the way.
