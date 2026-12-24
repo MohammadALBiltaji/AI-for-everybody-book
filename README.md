@@ -1,55 +1,66 @@
-# AI For Everybody
+<p align="center">
+  <img src="Cover%20AI%20For%20Everybody.jpg" alt="AI For Everybody cover" width="320">
+</p>
 
-> This is a book by an AI nerd, for everyone who isn't one.
+<h1 align="center">AI For Everybody</h1>
+<p align="center"><b>A book by an AI nerd, for everyone who isn't one.</b><br>
+Book 1 of the <i>AI For Everybody</i> series, by Mohammad AL-Biltaji</p>
 
-AI is basically a very well-optimized math system pretending to sound like a person. That's it. That's the whole secret.
+<p align="center">
+  <a href="AI-FOR-EVERYBODY.pdf"><b>📖 Read the book (PDF)</b></a> · <a href="AI-for-Everybody-Arabic.pdf"><b>📖 النسخة العربية (PDF)</b></a>
+</p>
 
-This free book is a casual talk between me and you about how machines actually work, with calculators and toasters along the way. No math background. No coding experience. You're going to see scary words, but do not panic. They always click by the end of the chapter.
+---
+
+## What is this?
+
+A free, casual book about how machines actually work, with calculators and toasters along the way.
+
+AI is basically a very well-optimized math system pretending to sound like a person. That's it. That's the whole secret. No math background. No coding experience. You're going to see scary words, but do not panic. They always click by the end of the chapter.
 
 This won't make you an AI developer. It'll make you someone who can't be bluffed by AI hype or AI fear anymore.
 
-## 📖 Read the book
+## What's inside
 
-- [AI For Everybody (English, PDF)](./AI-FOR-EVERYBODY.pdf)
-- [AI For Everybody (Arabic, PDF)](./AI-for-Everybody-Arabic.pdf)
-
-## Contents
-
-| Chapter | Title |
+| Chapter | What you'll learn |
 |---|---|
-| 1 | Speaking in Numbers (Inputs & Outputs) |
-| 2 | Deep Learning |
-| 3 | Machine Learning Paradigms |
-| 4 | How LLMs Work |
-| 5 | Reinforcement Learning |
-| 6 | Truth vs. Consensus |
+| **1. Speaking in Numbers** | Inputs and outputs: why binary is all a computer needs, and how everything becomes numbers |
+| **2. Deep Learning** | Backpropagation and dimensionality: how a network learns from its mistakes |
+| **3. Machine Learning Paradigms** | The four ways machines get educated |
+| **4. How LLMs Work** | What's really going on inside GPT, Gemini, Claude and the rest |
+| **5. Reinforcement Learning** | Learning from rewards, and how RLHF turned LLMs into chatbots |
+| **6. Truth vs. Consensus** | Where AI works well, where it silently fails, and how to tell the difference |
+
+Every chapter ends with a **knowledge check**, so you can see what stuck before moving on.
 
 ## Who is it for?
 
-Anyone curious about AI: students, parents, professionals, or anyone who keeps hearing about AI and wants to finally understand what's going on under the hood. No technical background needed.
+- Students curious about AI
+- Parents, teachers and professionals who keep hearing about AI and want to understand it
+- Anyone who wants to know what's going on under the hood, with no technical background
+
+No prerequisites. This is where the series starts.
 
 ## The AI For Everybody series
 
-1. **AI For Everybody** (this book)
-2. **Smart But Clueless**: a guide to working with LLMs
+1. **AI For Everybody** (this book): how AI actually works, in plain English
+2. **[Smart But Clueless](https://github.com/MohammadALBiltaji/Smart-but-clueless)**: a guide to working with LLMs
 3. **[The Math Behind The Engine](https://github.com/MohammadALBiltaji/The-Math-Behind-The-Engine)**: the math behind AI, taught as a language
 
 ## Support the work
 
-The book is free to read here. If you'd like to support it, you can buy a copy on the author's store pages. Same book, and it helps fund the next one.
+This book is free to read here, and it always will be. If you'd like to support it, you can buy a copy from the author's store. Same book, and it helps fund the next one.
 
-## Author
+## Feedback
 
-**Mohammad AL-Biltaji (Biji)**
-GitHub: [@MohammadALBiltaji](https://github.com/MohammadALBiltaji)
-Interested in translating the book or using it in a classroom? Email biltajimohammad@gmail.com
+Comments, reviews and suggestions are welcome:
+**biltajimohammad@gmail.com**, or open an [issue](../../issues) on this repo.
+Interested in translating the book or using it in a classroom? Get in touch.
 
 ## License
 
 [![CC BY-NC 4.0](https://licensebuttons.net/l/by-nc/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc/4.0/)
 
-© 2026 Mohammad AL-Biltaji. Licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
-
-You are free to share and adapt this book for any **non-commercial** purpose, as long as you give appropriate credit, link back to the original, and indicate if changes were made.
+© 2026 Mohammad AL-Biltaji. Licensed under [CC BY-NC 4.0](LICENSE): free to share, translate and adapt for non-commercial purposes, with credit. Others may not sell it.
 
 ISBN 978-9923-9607-2-1 · Deposit No. 2026/12/7810 (Department of the National Library, Jordan)
